@@ -6,6 +6,8 @@ public class MinerButton : MonoBehaviour
     public Transform spawnPoint;
 
     public int cost = 50;
+    public int minerIncome = 5;
+    public float minerSpeed = 3f;
 
     private bool purchased = false;
 
@@ -19,7 +21,11 @@ public class MinerButton : MonoBehaviour
             {
                 if (money.SpendMoney(cost))
                 {
-                    Instantiate(minerPrefab, spawnPoint.position, spawnPoint.rotation);
+                    GameObject newMiner = Instantiate(minerPrefab, spawnPoint.position, spawnPoint.rotation);
+
+                    Miner miner = newMiner.GetComponent<Miner>();
+                    miner.moneyPerMine = minerIncome;
+                    miner.miningTime = minerSpeed;
 
                     purchased = true;
                     gameObject.SetActive(false);

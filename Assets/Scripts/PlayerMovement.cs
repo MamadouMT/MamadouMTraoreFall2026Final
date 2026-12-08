@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class PlayerMovement : MonoBehaviour
@@ -8,11 +9,13 @@ public class PlayerMovement : MonoBehaviour
     public float gravity = -9.81f;
 
     private CharacterController controller;
+    private Animator animator;
     private Vector3 velocity;
 
     void Start()
     {
         controller = GetComponent<CharacterController>();
+        animator = GetComponentInChildren<Animator>();
     }
 
     void Update()
@@ -21,6 +24,8 @@ public class PlayerMovement : MonoBehaviour
         float z = Input.GetAxis("Vertical");
 
         Vector3 move = transform.right * x + transform.forward * z;
+
+        animator.SetBool("IsWalking", move.magnitude > 0.1f);
 
         float speed = Input.GetKey(KeyCode.LeftShift) ? sprintSpeed : moveSpeed;
 
