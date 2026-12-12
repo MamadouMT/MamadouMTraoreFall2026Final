@@ -1225,7 +1225,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 03adadff39b6e264f8e8dd1f22d95cd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MinerButton
-  minerPrefab: {fileID: 1131174404278373908, guid: 34ca04ba26795344ab03008b9b3e6a85, type: 3}
+  minerPrefab: {fileID: 1144726681098401155, guid: f62ac34b52485c749a1890f327ad9671, type: 3}
   spawnPoint: {fileID: 1456323031}
   cost: 75
   minerIncome: 15
@@ -9195,7 +9195,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 03adadff39b6e264f8e8dd1f22d95cd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MinerButton
-  minerPrefab: {fileID: 1131174404278373908, guid: 34ca04ba26795344ab03008b9b3e6a85, type: 3}
+  minerPrefab: {fileID: 1144726681098401155, guid: f62ac34b52485c749a1890f327ad9671, type: 3}
   spawnPoint: {fileID: 604003403}
   cost: 100
   minerIncome: 20
@@ -11288,7 +11288,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 03adadff39b6e264f8e8dd1f22d95cd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MinerButton
-  minerPrefab: {fileID: 1131174404278373908, guid: 34ca04ba26795344ab03008b9b3e6a85, type: 3}
+  minerPrefab: {fileID: 1144726681098401155, guid: f62ac34b52485c749a1890f327ad9671, type: 3}
   spawnPoint: {fileID: 204007023}
   cost: 25
   minerIncome: 5
@@ -12171,7 +12171,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 03adadff39b6e264f8e8dd1f22d95cd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MinerButton
-  minerPrefab: {fileID: 1131174404278373908, guid: 34ca04ba26795344ab03008b9b3e6a85, type: 3}
+  minerPrefab: {fileID: 1144726681098401155, guid: f62ac34b52485c749a1890f327ad9671, type: 3}
   spawnPoint: {fileID: 477739173}
   cost: 50
   minerIncome: 10
